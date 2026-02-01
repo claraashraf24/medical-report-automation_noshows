@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+
+# Data files (healthcare-sensitive)
+data/*.csv
+data/*.xlsx
+
+# Generated reports
+reports/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
